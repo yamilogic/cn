@@ -18,6 +18,9 @@ import { fileURLToPath, pathToFileURL } from "node:url"
 import { build } from "cn/build"
 import { createCn } from "cn/engine"
 import { twMerge as ref } from "tailwind-merge"
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 const bin = fileURLToPath(new URL("../../cn/bin/cn.mjs", import.meta.url))
 // TypeScript is a devDependency of the cn package, not of this one.
