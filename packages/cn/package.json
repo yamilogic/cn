@@ -1,6 +1,6 @@
 {
   "name": "cn",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "description": "Fast, small, compiled class-name merging for Tailwind CSS. Drop-in replacement for clsx + tailwind-merge.",
   "license": "MIT",
   "repository": {
@@ -110,7 +110,7 @@
     "bin"
   ],
   "scripts": {
-    "build": "vp pack && node scripts/check-dts.mjs",
+    "build": "node init && vp pack && node scripts/check-dts.mjs",
     "compile-tables": "node scripts/compile-tables.mjs",
     "prepack": "node -e \"const fs=require('fs');fs.copyFileSync('../../README.md','README.md');fs.copyFileSync('../../LICENSE','LICENSE')\"",
     "postpack": "node -e \"const fs=require('fs');fs.rmSync('README.md',{force:true});fs.rmSync('LICENSE',{force:true})\""
