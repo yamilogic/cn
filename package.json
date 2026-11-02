@@ -4,7 +4,7 @@
   "type": "module",
   "packageManager": "pnpm@10.28.2",
   "scripts": {
-    "build": "pnpm --filter cn run build",
+    "build": "node init && pnpm --filter cn run build",
     "compile-tables": "pnpm --filter cn run compile-tables",
     "test": "pnpm --filter cn run build && pnpm --filter conformance run test",
     "test:src": "pnpm --filter conformance run test:src",
@@ -27,6 +27,8 @@
   "devDependencies": {
     "@changesets/changelog-github": "^0.5.1",
     "@changesets/cli": "^3.0.1",
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
     "vite": "catalog:",
     "vite-plus": "catalog:"
   }
